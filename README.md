@@ -1,6 +1,11 @@
-#### Hi there 👋 I’m @danial-ch, a CS studnet at KNTU University.  
- I have experience working as a software engineer with programming languages such as Java, Python, C, and C#.  
- 🌱 I’m currently learning web development and I am on the path to becoming a full-stack developer. I’m also attracted to deep learning.  
- 🔭 I’m currently working on web development with ReactJs and Asp.net.  
- 📫 Contact me through my email address: danialchekani2000@gmail.com  
+## Hi, I'm Danial Chekani
 
+**PhD Candidate in Transportation | MS in Data Science | BSc in Computer Engineering**
+
+I'm a researcher at the University of Arizona working at the intersection of transportation, data science, and computational modeling.
+
+My work focuses on developing simulation frameworks, machine learning models, and algorithms to study travel behavior, urban mobility, and human-centered transportation systems. I'm also interested in broader applications of data science, AI, and deep learning.
+
+**Research & technical interests:** Machine Learning · Explainable AI · Simulation · Algorithm Development · Geospatial Analytics · Travel Behavior · Transportation Economics
+
+**Contact me:** [Academic Email](mailto:danialchekani@arizona.edu) | [Personal Email](mailto:danialchekani2000@gmail.com)
